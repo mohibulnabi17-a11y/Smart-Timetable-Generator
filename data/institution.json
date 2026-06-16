@@ -1,0 +1,149 @@
+{
+  "name": "ucp",
+  "teachers": [],
+  "buildings": [
+    {
+      "name": "a",
+      "totalFloors": 3,
+      "floors": [
+        {
+          "floorNumber": 1,
+          "assignedDepartment": "",
+          "assignedYear": "",
+          "rooms": [
+            {
+              "roomNumber": "a1-01",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a1-02",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a1-03",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a1-04",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a1-05",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            }
+          ]
+        },
+        {
+          "floorNumber": 2,
+          "assignedDepartment": "",
+          "assignedYear": "",
+          "rooms": [
+            {
+              "roomNumber": "a2-01",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a2-02",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a2-03",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a2-04",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a2-05",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            }
+          ]
+        },
+        {
+          "floorNumber": 3,
+          "assignedDepartment": "",
+          "assignedYear": "",
+          "rooms": [
+            {
+              "roomNumber": "a3-01",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a3-02",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a3-03",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a3-04",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            },
+            {
+              "roomNumber": "a3-05",
+              "roomType": "CLASS",
+              "assignedYear": "",
+              "assignedSection": "",
+              "isOccupied": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "departments": [
+    {
+      "name": "it",
+      "assignedBuilding": "a",
+      "assignedFloor": -1,
+      "years": ["1st Year"],
+      "subjects": ["dsa"]
+    }
+  ],
+  "timetables": [
+  ]
+}

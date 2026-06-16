@@ -1,0 +1,14 @@
+src/gui/DepartmentPanel.java
+src/gui/BuildingPanel.java
+src/gui/DashboardPanel.java
+src/gui/TimetablePanel.java
+src/gui/MainFrame.java
+src/models/Timetable.java
+src/models/Floor.java
+src/models/Room.java
+src/models/Building.java
+src/models/Institution.java
+src/models/Department.java
+src/Main.java
+src/filehandling/JSONHandler.java
+src/filehandling/CSVHandler.java
